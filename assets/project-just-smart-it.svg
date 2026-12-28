@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-label="Just Smart IT Solutions — Digital agency platform delivering web engineering, SEO/AEO &amp; AI.">
+  <defs>
+    <linearGradient id="pj-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12141e"/>
+      <stop offset="100%" stop-color="#0b0c12"/>
+    </linearGradient>
+    <radialGradient id="pj-glow" cx="84%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0b0c12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pj-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pj-d { font-family: Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
+    .pj-n { font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
+    .pj-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect width="1200" height="252" rx="18" fill="url(#pj-bg)" stroke="#38bdf8" stroke-opacity="0.24"/>
+  <rect width="1200" height="252" rx="18" fill="url(#pj-glow)"/>
+  <rect x="0" y="0" width="460" height="2.2" rx="1" fill="url(#pj-top)"/>
+
+  <text class="pj-m" x="44" y="42" font-size="10.5" letter-spacing="2.1" fill="#38bdf8">05 · DEV + SEO · FLAGSHIP AGENCY · LIVE</text>
+  <text class="pj-d" x="44" y="84" font-size="38" font-weight="800" letter-spacing="-1" fill="#eef0f6">Just Smart IT Solutions</text>
+  <text class="pj-n" x="44" y="110" font-size="14" fill="#a1a6bc">Digital agency platform delivering web engineering, SEO/AEO &amp; AI.</text>
+  <text class="pj-m" x="44" y="132" font-size="10.5" fill="#747a94">BUILT &gt; <tspan fill="#a1a6bc">Full-stack web, multi-channel ads &amp; deployment ops</tspan></text>
+
+  <text class='pj-d' x='44' y='168' font-size='26' font-weight='800' fill='#eef0f6'>20+</text><text class='pj-n' x='44' y='188' font-size='11.2' fill='#747a94'>Client sites delivered</text><text class='pj-d' x='234' y='168' font-size='26' font-weight='800' fill='#eef0f6'>AU</text><text class='pj-n' x='234' y='188' font-size='11.2' fill='#747a94'>Primary growth market</text><text class='pj-d' x='424' y='168' font-size='26' font-weight='800' fill='#eef0f6'>Full-Stack</text><text class='pj-n' x='424' y='188' font-size='11.2' fill='#747a94'>Web + SEO + Ads</text>
+  <rect x='44' y='204' width='68' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pj-m' x='78' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>Agency</text><rect x='120' y='204' width='75' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pj-m' x='157.5' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>SEO/AEO</text><rect x='203' y='204' width='113' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pj-m' x='259.5' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>AI Workflows</text><rect x='324' y='204' width='68' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pj-m' x='358' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>Vercel</text><rect x='400' y='204' width='58' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pj-m' x='429' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>VPS</text>
+
+  <!-- Right architectural motif -->
+  <g transform="translate(768, 22)">
+      <rect width="396" height="208" rx="14" fill="#090b12" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.28"/>
+  <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" letter-spacing="1.6" fill="#747a94">AGENCY GROWTH SYSTEM · FLAGSHIP</text>
+  <g transform="translate(198, 108)">
+    <line x1="-102" y1="-34" x2="0" y2="0" stroke="#8e8bff" stroke-opacity="0.45"/>
+    <line x1="102" y1="-34" x2="0" y2="0" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <line x1="-102" y1="34" x2="0" y2="0" stroke="#e0be73" stroke-opacity="0.45"/>
+    <line x1="102" y1="34" x2="0" y2="0" stroke="#635bff" stroke-opacity="0.55"/>
+    <rect x="-56" y="-20" width="112" height="40" rx="20" fill="#635bff" fill-opacity="0.42" stroke="#38bdf8" stroke-opacity="0.8"/>
+    <text x="0" y="4" text-anchor="middle" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#eef0f6">Just Smart IT</text>
+    <rect x="-152" y="-48" width="76" height="26" rx="8" fill="#191c2b" stroke="#8e8bff" stroke-opacity="0.4"/>
+    <text x="-114" y="-31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#8e8bff">WEB DEV</text>
+    <rect x="76" y="-48" width="76" height="26" rx="8" fill="#191c2b" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="114" y="-31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#38bdf8">SEO/AEO</text>
+    <rect x="-152" y="22" width="76" height="26" rx="8" fill="#191c2b" stroke="#e0be73" stroke-opacity="0.4"/>
+    <text x="-114" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#e0be73">AI OPS</text>
+    <rect x="76" y="22" width="76" height="26" rx="8" fill="#191c2b" stroke="#635bff" stroke-opacity="0.55"/>
+    <text x="114" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#eef0f6">ADS</text>
+  </g>
+  <text x="20" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#747a94">justsmartitsolutions.com.au · agency platform</text>
+  </g>
+</svg>

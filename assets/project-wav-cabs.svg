@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-label="WAV Cabs — Wheelchair-accessible cab booking platform across Greater Sydney.">
+  <defs>
+    <linearGradient id="pw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12141e"/>
+      <stop offset="100%" stop-color="#0b0c12"/>
+    </linearGradient>
+    <radialGradient id="pw-glow" cx="84%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0b0c12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pw-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pw-d { font-family: Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
+    .pw-n { font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
+    .pw-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect width="1200" height="252" rx="18" fill="url(#pw-bg)" stroke="#38bdf8" stroke-opacity="0.24"/>
+  <rect width="1200" height="252" rx="18" fill="url(#pw-glow)"/>
+  <rect x="0" y="0" width="460" height="2.2" rx="1" fill="url(#pw-top)"/>
+
+  <text class="pw-m" x="44" y="42" font-size="10.5" letter-spacing="2.1" fill="#38bdf8">01 · DEV + SEO · ACCESSIBLE MOBILITY · LIVE</text>
+  <text class="pw-d" x="44" y="84" font-size="38" font-weight="800" letter-spacing="-1" fill="#eef0f6">WAV Cabs</text>
+  <text class="pw-n" x="44" y="110" font-size="14" fill="#a1a6bc">Wheelchair-accessible cab booking platform across Greater Sydney.</text>
+  <text class="pw-m" x="44" y="132" font-size="10.5" fill="#747a94">BUILT &gt; <tspan fill="#a1a6bc">Custom site + Technical, On-Page &amp; Local/GEO SEO</tspan></text>
+
+  <text class='pw-d' x='44' y='168' font-size='26' font-weight='800' fill='#eef0f6'>Sydney</text><text class='pw-n' x='44' y='188' font-size='11.2' fill='#747a94'>Greater metro coverage</text><text class='pw-d' x='234' y='168' font-size='26' font-weight='800' fill='#eef0f6'>Live</text><text class='pw-n' x='234' y='188' font-size='11.2' fill='#747a94'>Production platform</text><text class='pw-d' x='424' y='168' font-size='26' font-weight='800' fill='#eef0f6'>Dev+SEO</text><text class='pw-n' x='424' y='188' font-size='11.2' fill='#747a94'>Full-stack + search</text>
+  <rect x='44' y='204' width='75' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pw-m' x='81.5' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>Web Dev</text><rect x='127' y='204' width='90' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pw-m' x='172' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>Local SEO</text><rect x='225' y='204' width='58' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pw-m' x='254' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>GEO</text><rect x='291' y='204' width='58' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pw-m' x='320' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>GA4</text><rect x='357' y='204' width='58' height='24' rx='12' fill='#191c2b' stroke='#38bdf8' stroke-opacity='0.34'/><text class='pw-m' x='386' y='220' text-anchor='middle' font-size='9.8' fill='#eef0f6'>GSC</text>
+
+  <!-- Right architectural motif -->
+  <g transform="translate(768, 22)">
+      <rect width="396" height="208" rx="14" fill="#090b12" fill-opacity="0.72" stroke="#8e8bff" stroke-opacity="0.2"/>
+  <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" letter-spacing="1.6" fill="#747a94">GREATER SYDNEY · BOOKING FLOW</text>
+  <path d="M 110 108 C 128 108, 128 70, 148 70" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <path d="M 250 70 C 268 70, 268 108, 288 108" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <path d="M 110 108 C 128 108, 128 148, 148 148" fill="none" stroke="#635bff" stroke-width="1.6"/>
+  <path d="M 250 148 C 268 148, 268 108, 288 108" fill="none" stroke="#635bff" stroke-width="1.6"/>
+  <rect x="20" y="90" width="90" height="36" rx="10" fill="#191c2b" stroke="#8e8bff" stroke-opacity="0.45"/>
+  <text x="65" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10" fill="#eef0f6">Pickup</text>
+  <rect x="148" y="52" width="102" height="36" rx="10" fill="#191c2b" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="199" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10" fill="#38bdf8">WAV Fleet</text>
+  <rect x="148" y="130" width="102" height="36" rx="10" fill="#191c2b" stroke="#635bff" stroke-opacity="0.6"/>
+  <text x="199" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10" fill="#8e8bff">Local SEO</text>
+  <rect x="288" y="90" width="88" height="36" rx="10" fill="#232258" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <text x="332" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="10" fill="#eef0f6">Confirmed</text>
+  <text x="20" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="9.5" fill="#747a94">wavcabs.com.au · mobile-first · GA4 + GSC</text>
+  </g>
+</svg>

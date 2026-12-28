@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="07 CONNECT: Let&apos;s build what ranks.">
+  <defs>
+    <linearGradient id="tn-line" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="1164" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.45" stop-color="#635bff"/>
+      <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tn-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0">
+      <stop offset="0" stop-color="#8e8bff"/>
+      <stop offset="0.5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#8e8bff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-200 0;220 0;-200 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="tn-pulse">
+      <stop offset="0" stop-color="#eef0f6"/>
+      <stop offset="0.45" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .tn-d { font-family: Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
+    .tn-s { font-family: Georgia, Iowan Old Style, Palatino Linotype, Times New Roman, serif; }
+    .tn-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; }
+    .tn-in { animation: tnIn 0.8s cubic-bezier(.16,1,.3,1) both; }
+    @keyframes tnIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .tn-in { animation: none; } }
+  </style>
+  <g class="tn-in">
+    <text class="tn-m" x="38" y="30" font-size="11.5" letter-spacing="3" fill="#747a94"><tspan fill="#38bdf8" font-weight="700">07</tspan>   CONNECT</text>
+    <text class="tn-m" x="1162" y="30" text-anchor="end" font-size="10.5" letter-spacing="2.3" fill="#747a94">OPEN INBOX</text>
+    <text class="tn-d" x="36" y="80" font-size="40" font-weight="700" letter-spacing="-1.1" fill="#eef0f6">Let&apos;s build <tspan class="tn-s" font-weight="400" font-style="italic" fill="url(#tn-sheen)">what ranks.</tspan></text>
+  </g>
+  <path d="M 38 100 H 1162" stroke="url(#tn-line)" stroke-width="1.2"/>
+  <circle cx="38" cy="100" r="6" fill="url(#tn-pulse)" opacity="0">
+    <animate attributeName="cx" values="38;1162" dur="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0" keyTimes="0;0.15;1" dur="6.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
