@@ -14,76 +14,6 @@
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 -1;0 1;0 -1" dur="4s" repeatCount="indefinite"/>
     </linearGradient>
-      <linearGradient id="eg-abt" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="egf-abt" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <style>
-      .eg-abt { stroke-dasharray: 532 2130; stroke-dashoffset: 2662; animation: egk-abt 6.8s linear -1.2s infinite; }
-      @keyframes egk-abt { to { stroke-dashoffset: 0; } }
-      @media (prefers-reduced-motion: reduce) { .eg-abt { display: none; } }
-    </style>
-      <linearGradient id="eg-term" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#a5a3ff"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="egf-term" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <style>
-      .eg-term { stroke-dasharray: 370 1482; stroke-dashoffset: 1852; animation: egk-term 5.6s linear -0.4s infinite; }
-      @keyframes egk-term { to { stroke-dashoffset: 0; } }
-      @media (prefers-reduced-motion: reduce) { .eg-term { display: none; } }
-    </style>
-      <linearGradient id="eg-ah1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="egf-ah1" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <style>
-      .eg-ah1 { stroke-dasharray: 155 621; stroke-dashoffset: 776; animation: egk-ah1 5s linear 0s infinite; }
-      @keyframes egk-ah1 { to { stroke-dashoffset: 0; } }
-      @media (prefers-reduced-motion: reduce) { .eg-ah1 { display: none; } }
-    </style>
-      <linearGradient id="eg-ah2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#a5a3ff"/>
-      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="egf-ah2" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <style>
-      .eg-ah2 { stroke-dasharray: 155 621; stroke-dashoffset: 776; animation: egk-ah2 5s linear -1.6s infinite; }
-      @keyframes egk-ah2 { to { stroke-dashoffset: 0; } }
-      @media (prefers-reduced-motion: reduce) { .eg-ah2 { display: none; } }
-    </style>
-      <linearGradient id="eg-ah3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#f0cc7a"/>
-      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="egf-ah3" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <style>
-      .eg-ah3 { stroke-dasharray: 155 621; stroke-dashoffset: 776; animation: egk-ah3 5s linear -3.2s infinite; }
-      @keyframes egk-ah3 { to { stroke-dashoffset: 0; } }
-      @media (prefers-reduced-motion: reduce) { .eg-ah3 { display: none; } }
-    </style>
   </defs>
   <style>
     .ab-d { font-family: Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif; }
@@ -155,9 +85,4 @@
     <text class="ab-d" x="20" y="62" font-size="25" font-weight="800" fill="#ffffff">MBA · 2026</text>
     <text class="ab-n" x="20" y="86" font-size="14" fill="#e2e8f0">Growth lead · ads, web &amp; ops</text>
   </g>
-  <rect class="eg-abt" x="1" y="1" width="958" height="388" rx="17.5" fill="none" stroke="url(#eg-abt)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-abt)"/>
-  <rect class="eg-term" x="24" y="24" width="596" height="342" rx="14" fill="none" stroke="url(#eg-term)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-term)"/>
-  <rect class="eg-ah1" x="640" y="24" width="296" height="104" rx="14" fill="none" stroke="url(#eg-ah1)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-ah1)"/>
-  <rect class="eg-ah2" x="640" y="143" width="296" height="104" rx="14" fill="none" stroke="url(#eg-ah2)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-ah2)"/>
-  <rect class="eg-ah3" x="640" y="262" width="296" height="104" rx="14" fill="none" stroke="url(#eg-ah3)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-ah3)"/>
 </svg>

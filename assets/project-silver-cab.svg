@@ -13,20 +13,6 @@
       <stop offset="0.6" stop-color="#f0cc7a" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#f0cc7a" stop-opacity="0"/>
     </linearGradient>
-      <linearGradient id="eg-ps" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="45%" stop-color="#f0cc7a"/>
-      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="egf-ps" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <style>
-      .eg-ps { stroke-dasharray: 474 1896; stroke-dashoffset: 2370; animation: egk-ps 6.2s linear -3.6s infinite; }
-      @keyframes egk-ps { to { stroke-dashoffset: 0; } }
-      @media (prefers-reduced-motion: reduce) { .eg-ps { display: none; } }
-    </style>
   </defs>
   <rect width="960" height="244" rx="18" fill="url(#ps-bg)" stroke="#f0cc7a" stroke-opacity="0.36" stroke-width="1.4"/>
   <rect width="960" height="244" rx="18" fill="url(#ps-glow)"/>
@@ -52,5 +38,4 @@
   <text x="312" y="158" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" fill="#e2e8f0">Local</text>
   <text x="16" y="191" font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" fill="#cbd5e1">silvercabservice.com</text>
   </g>
-  <rect class="eg-ps" x="1" y="1" width="958" height="242" rx="17.5" fill="none" stroke="url(#eg-ps)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-ps)"/>
 </svg>
