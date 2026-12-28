@@ -1,38 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="06 CERTIFICATIONS: Eleven credentials, verified.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 104" width="960" height="104" role="img" aria-label="06 CERTIFICATIONS: Eleven credentials, verified.">
   <defs>
-    <linearGradient id="tf-line" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="1164" y2="0">
+    <linearGradient id="tf-line" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="940" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.45" stop-color="#635bff"/>
+      <stop offset="0.55" stop-color="#635bff"/>
       <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="tf-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0">
-      <stop offset="0" stop-color="#8e8bff"/>
+    <linearGradient id="tf-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="540" y2="0">
+      <stop offset="0" stop-color="#a5a3ff"/>
       <stop offset="0.5" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#8e8bff"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-200 0;220 0;-200 0" dur="7s" repeatCount="indefinite"/>
+      <stop offset="1" stop-color="#a5a3ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-160 0;220 0;-160 0" dur="5.5s" repeatCount="indefinite"/>
     </linearGradient>
     <radialGradient id="tf-pulse">
-      <stop offset="0" stop-color="#eef0f6"/>
-      <stop offset="0.45" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#38bdf8" stop-opacity="0.85"/>
       <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <style>
-    .tf-d { font-family: Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
-    .tf-s { font-family: Georgia, Iowan Old Style, Palatino Linotype, Times New Roman, serif; }
-    .tf-m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; }
-    .tf-in { animation: tfIn 0.8s cubic-bezier(.16,1,.3,1) both; }
-    @keyframes tfIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-    @media (prefers-reduced-motion: reduce) { .tf-in { animation: none; } }
-  </style>
-  <g class="tf-in">
-    <text class="tf-m" x="38" y="30" font-size="11.5" letter-spacing="3" fill="#747a94"><tspan fill="#38bdf8" font-weight="700">06</tspan>   CERTIFICATIONS</text>
-    <text class="tf-m" x="1162" y="30" text-anchor="end" font-size="10.5" letter-spacing="2.3" fill="#747a94">SEO · ADS · WEB · CLOUD · AI</text>
-    <text class="tf-d" x="36" y="80" font-size="40" font-weight="700" letter-spacing="-1.1" fill="#eef0f6">Eleven credentials, <tspan class="tf-s" font-weight="400" font-style="italic" fill="url(#tf-sheen)">verified.</tspan></text>
-  </g>
-  <path d="M 38 100 H 1162" stroke="url(#tf-line)" stroke-width="1.2"/>
-  <circle cx="38" cy="100" r="6" fill="url(#tf-pulse)" opacity="0">
-    <animate attributeName="cx" values="38;1162" dur="6.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0.95;0" keyTimes="0;0.15;1" dur="6.5s" repeatCount="indefinite"/>
+  <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="22" y="26" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#cbd5e1"><tspan fill="#38bdf8">06</tspan>   CERTIFICATIONS</text>
+  <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="938" y="26" text-anchor="end" font-size="12" font-weight="600" letter-spacing="1.6" fill="#cbd5e1">SEO · ADS · WEB · AI</text>
+  <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="20" y="72" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#ffffff">Eleven credentials, <tspan font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-weight="700" font-style="italic" fill="url(#tf-sheen)">verified.</tspan></text>
+  <path d="M 22 90 H 938" stroke="url(#tf-line)" stroke-width="2"/>
+  <circle cx="22" cy="90" r="8" fill="url(#tf-pulse)" opacity="0">
+    <animate attributeName="cx" values="22;938" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="4.2s" repeatCount="indefinite"/>
   </circle>
 </svg>
