@@ -99,6 +99,20 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width
       <feGaussianBlur stdDeviation="2.6" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <linearGradient id="eg-hm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5a3ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-hm" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-hm { stroke-dasharray: 507 2027; stroke-dashoffset: 2534; animation: egk-hm 6.8s linear -0.5s infinite; }
+      @keyframes egk-hm { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-hm { display: none; } }
+    </style>
   </defs>
   <rect width="960" height="326" rx="18" fill="url(#ht-bg)" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.4"/>
   <rect width="960" height="326" rx="18" fill="url(#ht-glow)"/>
@@ -126,6 +140,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width
     ${LEVELS.map((c, i) => `<rect x="${38 + i * 17}" y="0" width="13" height="13" rx="3" fill="${c}"/>`).join("")}
     <text x="126" y="11" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">More</text>
   </g>
+  <rect class="eg-hm" x="1" y="1" width="958" height="324" rx="17.5" fill="none" stroke="url(#eg-hm)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-hm)"/>
 </svg>
 `;
 
