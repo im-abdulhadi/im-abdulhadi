@@ -1,4 +1,188 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 334" width="960" height="334" role="img" aria-label="11 verified certifications">
+  <defs>
+    <linearGradient id="eg-cf0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f0cc7a"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cf0" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cf0 { stroke-dasharray: 510 2040; stroke-dashoffset: 2550; animation: egk-cf0 7.4s linear 0s infinite; }
+      @keyframes egk-cf0 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cf0 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell0" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell0 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell0 4.8s linear 0s infinite; }
+      @keyframes egk-cfcell0 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell0 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell1" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell1 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell1 4.8s linear -0.4s infinite; }
+      @keyframes egk-cfcell1 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell1 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#a5a3ff"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell2" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell2 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell2 4.8s linear -0.8s infinite; }
+      @keyframes egk-cfcell2 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell2 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#a5a3ff"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell3" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell3 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell3 4.8s linear -1.2s infinite; }
+      @keyframes egk-cfcell3 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell3 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f0cc7a"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell4" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell4 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell4 4.8s linear -1.6s infinite; }
+      @keyframes egk-cfcell4 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell4 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f0cc7a"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell5" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell5 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell5 4.8s linear -2s infinite; }
+      @keyframes egk-cfcell5 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell5 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#635bff"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell6" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell6 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell6 4.8s linear -2.4s infinite; }
+      @keyframes egk-cfcell6 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell6 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#635bff"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell7" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell7 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell7 4.8s linear -2.8s infinite; }
+      @keyframes egk-cfcell7 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell7 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell8" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell8 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell8 4.8s linear -3.2s infinite; }
+      @keyframes egk-cfcell8 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell8 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#a5a3ff"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell9" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell9 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell9 4.8s linear -3.6s infinite; }
+      @keyframes egk-cfcell9 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell9 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f0cc7a"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell10" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell10 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell10 4.8s linear -4s infinite; }
+      @keyframes egk-cfcell10 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell10 { display: none; } }
+    </style>
+      <linearGradient id="eg-cfcell11" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f0cc7a"/>
+      <stop offset="100%" stop-color="#635bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-cfcell11" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-cfcell11 { stroke-dasharray: 119 476; stroke-dashoffset: 595; animation: egk-cfcell11 4.8s linear -4.4s infinite; }
+      @keyframes egk-cfcell11 { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-cfcell11 { display: none; } }
+    </style>
+  </defs>
   <rect width="960" height="334" rx="18" fill="#121524" stroke="#a5a3ff" stroke-opacity="0.3" stroke-width="1.3"/>
     <g transform="translate(22,22)">
     <rect width="220" height="88" rx="12" fill="#0d1122" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.3"/>
@@ -72,4 +256,17 @@
     <text x="14" y="54" font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">11 / 11 Verified</text>
     <text x="14" y="73" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#e2e8f0">View on portfolio →</text>
   </g>
+  <rect class="eg-cf0" x="1" y="1" width="958" height="332" rx="17.5" fill="none" stroke="url(#eg-cf0)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cf0)"/>
+  <rect class="eg-cfcell0" x="22" y="22" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell0)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell0)"/>
+  <rect class="eg-cfcell1" x="254" y="22" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell1)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell1)"/>
+  <rect class="eg-cfcell2" x="486" y="22" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell2)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell2)"/>
+  <rect class="eg-cfcell3" x="718" y="22" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell3)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell3)"/>
+  <rect class="eg-cfcell4" x="22" y="122" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell4)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell4)"/>
+  <rect class="eg-cfcell5" x="254" y="122" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell5)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell5)"/>
+  <rect class="eg-cfcell6" x="486" y="122" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell6)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell6)"/>
+  <rect class="eg-cfcell7" x="718" y="122" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell7)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell7)"/>
+  <rect class="eg-cfcell8" x="22" y="222" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell8)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell8)"/>
+  <rect class="eg-cfcell9" x="254" y="222" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell9)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell9)"/>
+  <rect class="eg-cfcell10" x="486" y="222" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell10)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell10)"/>
+  <rect class="eg-cfcell11" x="718" y="222" width="220" height="88" rx="12" fill="none" stroke="url(#eg-cfcell11)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-cfcell11)"/>
 </svg>

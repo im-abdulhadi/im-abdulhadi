@@ -17,6 +17,20 @@
       <stop offset="100%" stop-color="#a5a3ff"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-140 0;140 0;-140 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
+      <linearGradient id="eg-ft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5a3ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="egf-ft" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .eg-ft { stroke-dasharray: 451 1803; stroke-dashoffset: 2254; animation: egk-ft 6s linear 0s infinite; }
+      @keyframes egk-ft { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .eg-ft { display: none; } }
+    </style>
   </defs>
   <rect width="960" height="186" rx="18" fill="url(#ft-bg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.4"/>
   <rect width="960" height="186" rx="18" fill="url(#ft-glow)"/>
@@ -27,4 +41,5 @@
   </circle>
   <text x="480" y="130" text-anchor="middle" font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-size="18.5" font-style="italic" fill="#ffffff">Engineering search visibility. Building sites that convert.</text>
   <text x="480" y="158" text-anchor="middle" font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#cbd5e1">SEO  ·  FULL-STACK  ·  AI-NATIVE  ·  HYDERABAD, INDIA</text>
+  <rect class="eg-ft" x="1" y="1" width="958" height="184" rx="17.5" fill="none" stroke="url(#eg-ft)" stroke-width="2.2" stroke-linecap="round" filter="url(#egf-ft)"/>
 </svg>
