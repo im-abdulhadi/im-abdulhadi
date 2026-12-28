@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 38" width="280" height="38" role="img" aria-label="PORTFOLIO abdulhadi.vercel.app">
+  <defs>
+    <linearGradient id="bp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#635bff"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="bp-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1.4 0;1.4 0;1.4 0" keyTimes="0;0.45;1" dur="5.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="bp-clip"><rect x="0.75" y="0.75" width="278.5" height="36.5" rx="18.25"/></clipPath>
+  </defs>
+  <g clip-path="url(#bp-clip)">
+    <rect x="0" y="0" width="280" height="38" fill="#121524"/>
+    <rect x="116" y="0" width="164" height="38" fill="url(#bp-bg)"/>
+    <rect x="116" y="0" width="164" height="38" fill="url(#bp-sheen)"/>
+    <line x1="116" y1="0" x2="116" y2="38" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  </g>
+  <rect x="0.75" y="0.75" width="278.5" height="36.5" rx="18.25" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <g transform="translate(14, 11)"><path d="M8 1.5L15 14H1L8 1.5Z" fill="#ffffff"/></g>
+  <text x="36" y="23.5" font-family="Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">PORTFOLIO</text>
+  <text x="198" y="23.5" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.3" fill="#ffffff">abdulhadi.vercel.app</text>
+</svg>

@@ -57,6 +57,17 @@
     <clipPath id="h-arch-clip">
       <path d="M 636 168 A 122 122 0 0 1 880 168 L 880 364 L 636 364 Z"/>
     </clipPath>
+      <linearGradient id="h-sheen-name" gradientUnits="userSpaceOnUse" x1="-220" y1="0" x2="20" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;720 0;720 0" keyTimes="0;0.42;1" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="h-name-soft" x="-10%" y="-25%" width="120%" height="150%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
   <style>
     .hd { font-family: Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif; }
@@ -158,6 +169,11 @@
     <!-- Bold Eye-Catching Display Name -->
     <text class="hd" x="38" y="176" font-size="60" font-weight="900" letter-spacing="-1.6" fill="#ffffff">Mohammed</text>
     <text class="hs" x="38" y="242" font-size="62" font-weight="700" font-style="italic" letter-spacing="-1" fill="url(#h-name-grad)">Abdul Hadi.</text>
+    <!-- Specular light sweep across Mohammed + Abdul Hadi. -->
+    <g pointer-events="none" filter="url(#h-name-soft)">
+      <text class="hd" x="38" y="176" font-size="60" font-weight="900" letter-spacing="-1.6" fill="url(#h-sheen-name)">Mohammed</text>
+      <text class="hs" x="38" y="242" font-size="62" font-weight="700" font-style="italic" letter-spacing="-1" fill="url(#h-sheen-name)">Abdul Hadi.</text>
+    </g>
 
     <!-- Crisp Readable Role + Tagline -->
     <text class="hn" x="40" y="284" font-size="15.5" font-weight="700" letter-spacing="1.2" fill="#ffffff">SEO SPECIALIST  ·  FULL-STACK  ·  DIGITAL MARKETER</text>
