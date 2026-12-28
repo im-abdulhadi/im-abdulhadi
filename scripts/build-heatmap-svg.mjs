@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Renders assets/contribution-heatmap.svg from data/contributions.json
- * in Abdul Hadi's obsidian-indigo portfolio palette.
+ * with a glowing serpentine animated snake in Abdul Hadi's obsidian-indigo palette.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -11,78 +11,120 @@ const OUTPUT = process.env.OUTPUT_PATH || "assets/contribution-heatmap.svg";
 
 const data = JSON.parse(fs.readFileSync(path.resolve(INPUT), "utf8"));
 const days = data.days || [];
-const total = days.reduce((s, d) => s + (d.count || 0), 0);
-const activeDays = days.filter((d) => (d.count || 0) > 0).length;
-
-let cur = 0;
-let longest = 0;
+let total = 0, active = 0, run = 0, best = 0;
 for (const d of days) {
-  if ((d.count || 0) > 0) {
-    cur += 1;
-    if (cur > longest) longest = cur;
+  const c = d.count || 0;
+  total += c;
+  if (c > 0) {
+    active++;
+    if (++run > best) best = run;
   } else {
-    cur = 0;
+    run = 0;
   }
 }
 
-const LEVELS = ["#151827", "#262463", "#4338ca", "#635bff", "#38bdf8"];
+const LEVELS = ["#151a30", "#2d2a78", "#4f46e5", "#635bff", "#38bdf8"];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const CELL = 13, GAP = 3, STEP = CELL + GAP, GX = 72, GY = 152;
+const firstDow = days.length ? new Date(`${days[0].date}T00:00:00Z`).getUTCDay() : 0;
+const weeksCount = days.length ? Math.floor((days.length - 1 + firstDow) / 7) + 1 : 53;
 
-const firstDow = days.length ? new Date(days[0].date + "T00:00:00Z").getUTCDay() : 0;
-let cells = "";
-let monthLabels = "";
-let lastMonth = -1;
-
-days.forEach((d, idx) => {
-  const pos = idx + firstDow;
-  const w = Math.floor(pos / 7);
-  const r = pos % 7;
-  const x = 72 + w * 20;
-  const y = 128 + r * 18;
-  const lv = Math.max(0, Math.min(4, d.level || 0));
-  cells += `<rect x="${x}" y="${y}" width="14" height="14" rx="3" fill="${LEVELS[lv]}"><title>${d.date}: ${d.count} contribution(s)</title></rect>`;
-  const m = Number(d.date.slice(5, 7)) - 1;
-  if (r === 0 && m !== lastMonth && w < 51) {
-    lastMonth = m;
-    monthLabels += `<text x="${x}" y="118" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.8" fill="#747a94">${MONTHS[m]}</text>`;
+const route = [[GX + CELL / 2, GY + CELL / 2 - STEP]];
+for (let w = 0; w < weeksCount; w++) {
+  for (let r = 0; r < 7; r++) {
+    const dow = w % 2 === 0 ? r : 6 - r;
+    route.push([GX + w * STEP + CELL / 2, GY + dow * STEP + CELL / 2]);
   }
-});
+}
+const lastW = weeksCount - 1;
+const lastDow = lastW % 2 === 0 ? 6 : 0;
+route.push([GX + (lastW + 1) * STEP + CELL / 2, GY + lastDow * STEP + CELL / 2]);
+const routeD = "M" + route.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(" L");
+
+const SNAKE_DT = 0.045;
+const runTime = (route.length - 1) * SNAKE_DT;
+const loop = runTime + 2.4;
+const runFrac = (runTime / loop).toFixed(4);
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="GitHub contribution heatmap for ${esc(data.login)}">
+let cellsXml = "";
+let monthLabels = "";
+let lastM = -1;
+days.forEach((d, i) => {
+  const pos = i + firstDow;
+  const w = Math.floor(pos / 7);
+  const dow = pos % 7;
+  const x = GX + w * STEP;
+  const y = GY + dow * STEP;
+  const lv = Math.max(0, Math.min(4, d.level || 0));
+  const col = LEVELS[lv];
+  const m = Number(d.date.slice(5, 7)) - 1;
+  if (m !== lastM && w < 51) {
+    lastM = m;
+    monthLabels += `<text x="${x}" y="${GY - 10}">${MONTHS[m]}</text>`;
+  }
+  const glow = lv >= 3 ? ` filter="url(#snk-glow)"` : "";
+  if ((d.count || 0) > 0) {
+    const rIdx = w * 7 + (w % 2 === 0 ? dow : 6 - dow) + 1;
+    const kt = Math.min(0.99, (rIdx * SNAKE_DT) / loop).toFixed(4);
+    cellsXml += `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="3" fill="${col}"${glow}><title>${esc(d.date)}: ${d.count} contribution(s)</title><animate attributeName="fill" values="${col};${LEVELS[0]}" keyTimes="0;${kt}" calcMode="discrete" dur="${loop.toFixed(2)}s" begin="1.2s" repeatCount="indefinite"/></rect>`;
+  } else {
+    cellsXml += `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="3" fill="${col}"/>`;
+  }
+});
+
+let snakeSegs = "";
+for (let s = 7; s >= 0; s--) {
+  const lag = s * 0.06;
+  const size = s === 0 ? 14 : Math.max(7, 13 - s);
+  const half = size / 2;
+  const fill = s === 0 ? "#ffffff" : s <= 2 ? "#38bdf8" : s <= 5 ? "#635bff" : "#a5a3ff";
+  const op = s === 0 ? "1" : (0.95 - s * 0.1).toFixed(2);
+  const flt = s === 0 ? ` filter="url(#snk-glow)"` : "";
+  snakeSegs += `<rect x="-${half}" y="-${half}" width="${size}" height="${size}" rx="4" fill="${fill}" opacity="${op}"${flt}><animateMotion dur="${loop.toFixed(2)}s" begin="${(1.2 + lag).toFixed(2)}s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;${runFrac};1" calcMode="linear" path="${routeD}"/></rect>`;
+}
+
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" role="img" aria-label="Building in public — animated contribution snake for ${esc(data.login)}">
   <defs>
     <linearGradient id="ht-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#12141e"/>
-      <stop offset="100%" stop-color="#0b0c12"/>
+      <stop offset="0%" stop-color="#121524"/>
+      <stop offset="100%" stop-color="#090a10"/>
     </linearGradient>
-    <radialGradient id="ht-glow" cx="82%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#635bff" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#0b0c12" stop-opacity="0"/>
+    <radialGradient id="ht-glow" cx="84%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#635bff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#090a10" stop-opacity="0"/>
     </radialGradient>
+    <filter id="snk-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <rect width="1200" height="300" rx="18" fill="url(#ht-bg)" stroke="#8e8bff" stroke-opacity="0.22"/>
-  <rect width="1200" height="300" rx="18" fill="url(#ht-glow)"/>
-  <text x="40" y="38" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="10" letter-spacing="2.2" fill="#38bdf8">COMMIT LOG · LIVE GITHUB ACTIVITY</text>
-  <text x="40" y="74" font-family='"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' font-size="26" font-weight="700" letter-spacing="-0.6" fill="#eef0f6">A year of building, <tspan font-family='Georgia, serif' font-weight="400" font-style="italic" fill="#8e8bff">one square at a time.</tspan></text>
-  <g transform="translate(768, 36)" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace'>
-    <text x="0" y="0" font-size="9.5" letter-spacing="1.6" fill="#747a94">CONTRIBUTIONS</text>
-    <text x="0" y="34" font-family='"Plus Jakarta Sans", sans-serif' font-size="28" font-weight="800" fill="#eef0f6">${total.toLocaleString()}</text>
-    <text x="128" y="0" font-size="9.5" letter-spacing="1.6" fill="#747a94">ACTIVE DAYS</text>
-    <text x="128" y="34" font-family='"Plus Jakarta Sans", sans-serif' font-size="28" font-weight="800" fill="#38bdf8">${activeDays}</text>
-    <text x="242" y="0" font-size="9.5" letter-spacing="1.6" fill="#747a94">LONGEST STREAK</text>
-    <text x="242" y="34" font-family='"Plus Jakarta Sans", sans-serif' font-size="28" font-weight="800" fill="#8e8bff">${longest}</text>
+  <rect width="960" height="326" rx="18" fill="url(#ht-bg)" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.4"/>
+  <rect width="960" height="326" rx="18" fill="url(#ht-glow)"/>
+  <text x="30" y="36" font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="11.5" font-weight="700" letter-spacing="2" fill="#38bdf8">BUILDING IN PUBLIC · LIVE ANIMATED SNAKE</text>
+  <text x="30" y="72" font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="800" fill="#ffffff">A year of shipping, <tspan font-family="Georgia, serif" font-style="italic" font-weight="700" fill="#a5a3ff">one square</tspan> at a time.</text>
+  <g transform="translate(596, 36)">
+    <text x="0" y="0" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#cbd5e1">COMMITS</text>
+    <text x="0" y="34" font-family="Trebuchet MS, sans-serif" font-size="30" font-weight="800" fill="#ffffff">${total.toLocaleString("en-US")}</text>
+    <text x="108" y="0" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#cbd5e1">ACTIVE</text>
+    <text x="108" y="34" font-family="Trebuchet MS, sans-serif" font-size="30" font-weight="800" fill="#38bdf8">${active}</text>
+    <text x="208" y="0" font-family="Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#cbd5e1">STREAK</text>
+    <text x="208" y="34" font-family="Trebuchet MS, sans-serif" font-size="30" font-weight="800" fill="#a5a3ff">${best}</text>
   </g>
-  ${monthLabels}
-  <text x="36" y="156" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#747a94">Mon</text>
-  <text x="36" y="192" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#747a94">Wed</text>
-  <text x="36" y="228" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#747a94">Fri</text>
-  ${cells}
-  <text x="40" y="276" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#747a94">source: public GitHub contribution calendar for @${esc(data.login)} · updated ${esc((data.fetchedAt || "").slice(0, 10))}</text>
-  <g transform="translate(1010, 265)">
-    <text x="0" y="10" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#747a94">Less</text>
-    ${LEVELS.map((c, i) => `<rect x="${34 + i * 16}" y="0" width="12" height="12" rx="3" fill="${c}"/>`).join("")}
-    <text x="118" y="10" font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' font-size="9.5" fill="#747a94">More</text>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="600" fill="#cbd5e1">${monthLabels}</g>
+  <g font-family="Consolas, monospace" font-size="10.8" font-weight="600" fill="#cbd5e1" text-anchor="end">
+    <text x="${GX - 10}" y="${GY + STEP + 10}">Mon</text>
+    <text x="${GX - 10}" y="${GY + 3 * STEP + 10}">Wed</text>
+    <text x="${GX - 10}" y="${GY + 5 * STEP + 10}">Fri</text>
+  </g>
+  ${cellsXml}
+  ${snakeSegs}
+  <text x="30" y="298" font-family="Consolas, monospace" font-size="11.2" fill="#cbd5e1">source: live GitHub calendar for @${esc(data.login)} · updated ${esc((data.fetchedAt || "").slice(0, 10))}</text>
+  <g transform="translate(778, 286)">
+    <text x="0" y="11" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">Less</text>
+    ${LEVELS.map((c, i) => `<rect x="${38 + i * 17}" y="0" width="13" height="13" rx="3" fill="${c}"/>`).join("")}
+    <text x="126" y="11" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">More</text>
   </g>
 </svg>
 `;
@@ -90,4 +132,4 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" widt
 const outFile = path.resolve(OUTPUT);
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, svg, "utf8");
-console.log(`Rendered ${OUTPUT} (${total} contributions, ${activeDays} active days, ${longest}-day streak)`);
+console.log(`Rendered animated snake heatmap ${OUTPUT} (${total} commits, ${active} active, ${best} streak)`);
