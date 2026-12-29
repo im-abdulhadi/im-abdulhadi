@@ -1,75 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 308" width="960" height="308" role="img" aria-label="Production impact and key metrics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 268" width="680" height="268" role="img" aria-label="Production impact and key metrics">
   <defs>
-    <linearGradient id="im-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#121524"/>
-      <stop offset="100%" stop-color="#090a10"/>
-    </linearGradient>
-    <radialGradient id="im-g1" cx="72%" cy="18%" r="60%">
-      <stop offset="0%" stop-color="#635bff" stop-opacity="0.52"/>
-      <stop offset="100%" stop-color="#090a10" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="im-g2" cx="72%" cy="18%" r="60%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#090a10" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="im-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#121524"/><stop offset="100%" stop-color="#090a10"/></linearGradient>
+    <radialGradient id="im-g1" cx="76%" cy="20%" r="60%"><stop offset="0%" stop-color="#635bff" stop-opacity="0.52"/><stop offset="100%" stop-color="#090a10" stop-opacity="0"/></radialGradient>
+    <radialGradient id="im-g2" cx="76%" cy="20%" r="60%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/><stop offset="100%" stop-color="#090a10" stop-opacity="0"/></radialGradient>
     <linearGradient id="im-sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/><stop offset="50%" stop-color="#ffffff" stop-opacity="0.09"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="-1.4 0;1.4 0;1.4 0" keyTimes="0;0.5;1" dur="5s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
-  <rect width="960" height="308" rx="18" fill="url(#im-bg)" stroke="#a5a3ff" stroke-opacity="0.32" stroke-width="1.4"/>
-
-  <g transform="translate(24, 24)">
-    <rect width="444" height="156" rx="16" fill="#0d1124" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.4"/>
-    <rect width="444" height="156" rx="16" fill="url(#im-g1)"/>
-    <rect width="444" height="156" rx="16" fill="url(#im-sweep)"/>
-    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="424" y="64" text-anchor="end" font-size="68" font-weight="900" fill="#ffffff" fill-opacity="0.11">20+</text>
-    <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="24" y="38" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#38bdf8">AUSTRALIAN MARKET · LIVE</text>
-    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="24" y="96" font-size="33" font-weight="800" fill="#ffffff">Live Sites &amp; Apps</text>
-    <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" x="24" y="122" font-size="15.5" fill="#e2e8f0">Mobility, healthcare &amp; agency builds</text>
+  <rect width="680" height="268" rx="16" fill="url(#im-bg)" stroke="#a5a3ff" stroke-opacity="0.32" stroke-width="1.3"/>
+  <g transform="translate(14, 14)">
+    <rect width="318" height="134" rx="14" fill="#0d1124" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.3"/>
+    <rect width="318" height="134" rx="14" fill="url(#im-g1)"/>
+    <rect width="318" height="134" rx="14" fill="url(#im-sweep)"/>
+    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="302" y="60" text-anchor="end" font-size="56" font-weight="900" fill="#ffffff" fill-opacity="0.12">20+</text>
+    <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="18" y="30" font-size="11" font-weight="700" letter-spacing="1.4" fill="#38bdf8">AU MARKET · LIVE</text>
+    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="18" y="78" font-size="27" font-weight="800" fill="#ffffff">Live Sites &amp; Apps</text>
+    <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" x="18" y="108" font-size="14" fill="#e2e8f0">Mobility, health &amp; agency</text>
   </g>
-  <g transform="translate(492, 24)">
-    <rect width="444" height="156" rx="16" fill="#0d1124" stroke="#f0cc7a" stroke-opacity="0.48" stroke-width="1.4"/>
-    <rect width="444" height="156" rx="16" fill="url(#im-g2)"/>
-    <rect width="444" height="156" rx="16" fill="url(#im-sweep)"/>
-    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="424" y="64" text-anchor="end" font-size="68" font-weight="900" fill="#f0cc7a" fill-opacity="0.13">11</text>
-    <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="24" y="38" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#f0cc7a">MULTI-DISCIPLINE · VERIFIED</text>
-    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="24" y="96" font-size="33" font-weight="800" fill="#ffffff">11 Certifications</text>
-    <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" x="24" y="122" font-size="15.5" fill="#e2e8f0">SEO, Ads, GA4, Web, Cloud &amp; AI</text>
+  <g transform="translate(348, 14)">
+    <rect width="318" height="134" rx="14" fill="#0d1124" stroke="#f0cc7a" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect width="318" height="134" rx="14" fill="url(#im-g2)"/>
+    <rect width="318" height="134" rx="14" fill="url(#im-sweep)"/>
+    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="302" y="60" text-anchor="end" font-size="56" font-weight="900" fill="#f0cc7a" fill-opacity="0.14">11</text>
+    <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="18" y="30" font-size="11" font-weight="700" letter-spacing="1.4" fill="#f0cc7a">VERIFIED</text>
+    <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="18" y="78" font-size="27" font-weight="800" fill="#ffffff">11 Certifications</text>
+    <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" x="18" y="108" font-size="14" fill="#e2e8f0">SEO, Ads, GA4, Web &amp; AI</text>
   </g>
 
-  <line x1="24" y1="204" x2="936" y2="204" stroke="#ffffff" stroke-opacity="0.14"/>
-  <g transform="translate(0, 232)">
-    <g transform="translate(36, 0)">
-      <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" y="0" font-size="11" font-weight="700" letter-spacing="1.4" fill="#cbd5e1">EXPERIENCE</text>
-      <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="36" font-size="32" font-weight="800" fill="#ffffff">1+ yr</text>
-      <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="57" font-size="13" fill="#e2e8f0">SEO &amp; full-stack</text>
-    </g>
-    <line x1="208" y1="-6" x2="208" y2="56" stroke="#ffffff" stroke-opacity="0.12"/>
-    <g transform="translate(228, 0)">
-      <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" y="0" font-size="11" font-weight="700" letter-spacing="1.4" fill="#cbd5e1">PORTFOLIO</text>
-      <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="36" font-size="32" font-weight="800" fill="#38bdf8">20</text>
-      <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="57" font-size="13" fill="#e2e8f0">Live sites &amp; apps</text>
-    </g>
-    <line x1="392" y1="-6" x2="392" y2="56" stroke="#ffffff" stroke-opacity="0.12"/>
-    <g transform="translate(412, 0)">
-      <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" y="0" font-size="11" font-weight="700" letter-spacing="1.4" fill="#cbd5e1">DEV + SEO</text>
-      <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="36" font-size="32" font-weight="800" fill="#a5a3ff">6</text>
-      <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="57" font-size="13" fill="#e2e8f0">Custom builds</text>
-    </g>
-    <line x1="576" y1="-6" x2="576" y2="56" stroke="#ffffff" stroke-opacity="0.12"/>
-    <g transform="translate(596, 0)">
-      <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" y="0" font-size="11" font-weight="700" letter-spacing="1.4" fill="#cbd5e1">CERTIFICATES</text>
-      <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="36" font-size="32" font-weight="800" fill="#f0cc7a">11</text>
-      <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="57" font-size="13" fill="#e2e8f0">Verified certs</text>
-    </g>
-    <line x1="760" y1="-6" x2="760" y2="56" stroke="#ffffff" stroke-opacity="0.12"/>
-    <g transform="translate(780, 0)">
-      <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" y="0" font-size="11" font-weight="700" letter-spacing="1.4" fill="#cbd5e1">SKILL TRACKS</text>
-      <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="36" font-size="32" font-weight="800" fill="#ffffff">65</text>
-      <text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="57" font-size="13" fill="#e2e8f0">Across 9 tracks</text>
-    </g>
+  <line x1="14" y1="168" x2="666" y2="168" stroke="#ffffff" stroke-opacity="0.14"/>
+  <g transform="translate(0, 196)">
+    <g transform="translate(22, 0)"><text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">EXP.</text><text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="34" font-size="30" font-weight="800" fill="#ffffff">1+yr</text><text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="54" font-size="12.5" fill="#e2e8f0">SEO &amp; dev</text></g>
+    <line x1="144" y1="-6" x2="144" y2="54" stroke="#ffffff" stroke-opacity="0.12"/>
+    <g transform="translate(160, 0)"><text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">SITES</text><text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="34" font-size="30" font-weight="800" fill="#38bdf8">20</text><text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="54" font-size="12.5" fill="#e2e8f0">Live apps</text></g>
+    <line x1="274" y1="-6" x2="274" y2="54" stroke="#ffffff" stroke-opacity="0.12"/>
+    <g transform="translate(290, 0)"><text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">DEV+SEO</text><text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="34" font-size="30" font-weight="800" fill="#a5a3ff">6</text><text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="54" font-size="12.5" fill="#e2e8f0">Custom</text></g>
+    <line x1="406" y1="-6" x2="406" y2="54" stroke="#ffffff" stroke-opacity="0.12"/>
+    <g transform="translate(422, 0)"><text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">CERTS</text><text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="34" font-size="30" font-weight="800" fill="#f0cc7a">11</text><text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="54" font-size="12.5" fill="#e2e8f0">Verified</text></g>
+    <line x1="538" y1="-6" x2="538" y2="54" stroke="#ffffff" stroke-opacity="0.12"/>
+    <g transform="translate(554, 0)"><text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1">SKILLS</text><text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" y="34" font-size="30" font-weight="800" fill="#ffffff">65</text><text font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" y="54" font-size="12.5" fill="#e2e8f0">9 tracks</text></g>
   </g>
 </svg>
