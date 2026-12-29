@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 82" width="680" height="82" role="img" aria-label="05 COMMIT LOG: Building in public.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 104" width="960" height="104" role="img" aria-label="05 COMMIT LOG: Building in public.">
   <defs>
-    <linearGradient id="tc-line" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="676" y2="0">
+    <linearGradient id="tc-line" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="940" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="0.55" stop-color="#635bff"/>
       <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="tc-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="460" y2="0">
+    <linearGradient id="tc-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="540" y2="0">
       <stop offset="0" stop-color="#a5a3ff"/>
       <stop offset="0.5" stop-color="#38bdf8"/>
       <stop offset="1" stop-color="#a5a3ff"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-120 0;180 0;-120 0" dur="5.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-160 0;220 0;-160 0" dur="5.5s" repeatCount="indefinite"/>
     </linearGradient>
     <radialGradient id="tc-pulse">
       <stop offset="0" stop-color="#ffffff"/>
@@ -17,12 +17,12 @@
       <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="4" y="20" font-size="13" font-weight="700" letter-spacing="2" fill="#cbd5e1"><tspan fill="#38bdf8">05</tspan>  COMMIT LOG</text>
-  <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="676" y="20" text-anchor="end" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#cbd5e1">LIVE SNAKE</text>
-  <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="2" y="60" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#ffffff">Building <tspan font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-weight="700" font-style="italic" fill="url(#tc-sheen)">in public.</tspan></text>
-  <path d="M 4 73 H 676" stroke="url(#tc-line)" stroke-width="2"/>
-  <circle cx="4" cy="73" r="6.5" fill="url(#tc-pulse)" opacity="0">
-    <animate attributeName="cx" values="4;676" dur="4.2s" repeatCount="indefinite"/>
+  <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="22" y="26" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#cbd5e1"><tspan fill="#38bdf8">05</tspan>   COMMIT LOG</text>
+  <text font-family="Consolas, SFMono-Regular, Menlo, Monaco, Liberation Mono, monospace" x="938" y="26" text-anchor="end" font-size="12" font-weight="600" letter-spacing="1.6" fill="#cbd5e1">LIVE SNAKE · DAILY SYNC</text>
+  <text font-family="Trebuchet MS, Segoe UI, Helvetica Neue, Arial, sans-serif" x="20" y="72" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#ffffff">Building <tspan font-family="Georgia, Palatino Linotype, Book Antiqua, Times New Roman, serif" font-weight="700" font-style="italic" fill="url(#tc-sheen)">in public.</tspan></text>
+  <path d="M 22 90 H 938" stroke="url(#tc-line)" stroke-width="2"/>
+  <circle cx="22" cy="90" r="8" fill="url(#tc-pulse)" opacity="0">
+    <animate attributeName="cx" values="22;938" dur="4.2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="4.2s" repeatCount="indefinite"/>
   </circle>
 </svg>
