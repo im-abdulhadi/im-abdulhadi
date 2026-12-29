@@ -3,7 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio — abdulhadi.vercel.app"></a>
+  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio — mohammed-abdul-hadi-portfolio.vercel.app"></a>
   <a href="https://www.linkedin.com/in/mohammed-abdul-hadi-1a021b31a/"><img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn — Connect"></a>
   <a href="mailto:abdulhadimohammed232004@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email — Say Hello"></a>
 </p>
@@ -57,7 +57,7 @@
 <p align="center">
   <a href="mailto:abdulhadimohammed232004@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email — Say Hello"></a>
   <a href="https://www.linkedin.com/in/mohammed-abdul-hadi-1a021b31a/"><img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn — Connect"></a>
-  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio — abdulhadi.vercel.app"></a>
+  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio — mohammed-abdul-hadi-portfolio.vercel.app"></a>
 </p>
 
 <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/">
