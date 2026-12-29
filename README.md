@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio — mohammed-abdul-hadi-portfolio.vercel.app"></a>
-  <a href="https://www.linkedin.com/in/mohammed-abdul-hadi-1a021b31a/"><img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn — Connect"></a>
-  <a href="mailto:abdulhadimohammed232004@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email — Say Hello"></a>
+  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="28" alt="Portfolio — abdulhadi.vercel.app"></a>
+  <a href="https://www.linkedin.com/in/mohammed-abdul-hadi-1a021b31a/"><img src="assets/btn-linkedin.svg" height="28" alt="LinkedIn — Connect"></a>
+  <a href="mailto:abdulhadimohammed232004@gmail.com"><img src="assets/btn-email.svg" height="28" alt="Email — Say Hello"></a>
 </p>
 
 <img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Abdul Hadi.">
@@ -18,27 +18,27 @@
 
 <a href="https://wavcabs.com.au/"><img src="assets/project-wav-cabs.svg" width="100%" alt="WAV Cabs: wheelchair-accessible cab booking platform across Greater Sydney. Developed + SEO."></a>
 <p align="center">
-  <a href="https://wavcabs.com.au/"><img src="assets/btn-wav-cabs.svg" height="34" alt="Live site — wavcabs.com.au"></a>
+  <a href="https://wavcabs.com.au/"><img src="assets/btn-wav-cabs.svg" height="27" alt="Live site — wavcabs.com.au"></a>
 </p>
 
 <a href="https://taxifarecalculatorsydney.com/"><img src="assets/project-taxi-fare.svg" width="100%" alt="Taxi Fare Calculator: interactive Sydney taxi fare estimation tool for NSW trip pricing."></a>
 <p align="center">
-  <a href="https://taxifarecalculatorsydney.com/"><img src="assets/btn-taxi-fare.svg" height="34" alt="Live site — Fare Calculator"></a>
+  <a href="https://taxifarecalculatorsydney.com/"><img src="assets/btn-taxi-fare.svg" height="27" alt="Live site — Fare Calculator"></a>
 </p>
 
 <a href="https://rigzie.com.au/"><img src="assets/project-rigzie.svg" width="100%" alt="Rigzie: modern Australian mobility and delivery platform built for speed and organic search growth."></a>
 <p align="center">
-  <a href="https://rigzie.com.au/"><img src="assets/btn-rigzie.svg" height="34" alt="Live site — rigzie.com.au"></a>
+  <a href="https://rigzie.com.au/"><img src="assets/btn-rigzie.svg" height="27" alt="Live site — rigzie.com.au"></a>
 </p>
 
 <a href="https://silvercabservice.com/"><img src="assets/project-silver-cab.svg" width="100%" alt="Silver Cab Service: premium cab booking site focused on fast mobile conversion and high-ranking local pages."></a>
 <p align="center">
-  <a href="https://silvercabservice.com/"><img src="assets/btn-silver-cab.svg" height="34" alt="Live site — silvercabservice.com"></a>
+  <a href="https://silvercabservice.com/"><img src="assets/btn-silver-cab.svg" height="27" alt="Live site — silvercabservice.com"></a>
 </p>
 
 <a href="https://justsmartitsolutions.com.au/"><img src="assets/project-just-smart-it.svg" width="100%" alt="Just Smart IT Solutions: flagship digital agency platform delivering web engineering, SEO/AEO growth and AI workflows."></a>
 <p align="center">
-  <a href="https://justsmartitsolutions.com.au/"><img src="assets/btn-just-smart-it.svg" height="34" alt="Live site — Just Smart IT"></a>
+  <a href="https://justsmartitsolutions.com.au/"><img src="assets/btn-just-smart-it.svg" height="27" alt="Live site — Just Smart IT"></a>
 </p>
 
 <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/projects-more.svg" width="100%" alt="15 additional live production sites across the Australian market."></a>
@@ -55,9 +55,9 @@
 <img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let's build what ranks.">
 
 <p align="center">
-  <a href="mailto:abdulhadimohammed232004@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email — Say Hello"></a>
-  <a href="https://www.linkedin.com/in/mohammed-abdul-hadi-1a021b31a/"><img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn — Connect"></a>
-  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio — mohammed-abdul-hadi-portfolio.vercel.app"></a>
+  <a href="mailto:abdulhadimohammed232004@gmail.com"><img src="assets/btn-email.svg" height="28" alt="Email — Say Hello"></a>
+  <a href="https://www.linkedin.com/in/mohammed-abdul-hadi-1a021b31a/"><img src="assets/btn-linkedin.svg" height="28" alt="LinkedIn — Connect"></a>
+  <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="28" alt="Portfolio — abdulhadi.vercel.app"></a>
 </p>
 
 <a href="https://mohammed-abdul-hadi-portfolio.vercel.app/">
